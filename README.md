@@ -17,6 +17,20 @@
 
 ## 🚀 Projects
 
+### 🌦️ [WeatherStation](https://github.com/Max-Engineer/WeatherStation)
+
+Cross-platform weather application built with **C# and .NET MAUI**, integrating the Open-Meteo API to deliver weather forecasts for Windows and Android.
+
+**Features:**
+- Current weather conditions and 7-day forecasts
+- Multiple location management
+- Side-by-side weather comparison
+- Weather planning
+- Dark and light themes
+- Responsive desktop and mobile interfaces
+
+**Technologies:** C# · .NET MAUI · Open-Meteo API · XAML · Windows · Android
+
 ### 🔐 [SecureVault API](https://github.com/Max-Engineer/SecureVaultProject)
 
 Secure REST API built with **Java** and **Spring Boot**.
