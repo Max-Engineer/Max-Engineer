@@ -31,6 +31,8 @@ Cross-platform weather application built with **C# and .NET MAUI**, integrating 
 
 **Technologies:** C# · .NET MAUI · Open-Meteo API · XAML · Windows · Android
 
+---
+
 ### 🔐 [SecureVault API](https://github.com/Max-Engineer/SecureVaultProject)
 
 Secure REST API built with **Java** and **Spring Boot**.
